@@ -1,0 +1,20 @@
+# datos medicos crudos (pesados y con licencia propia)
+data/raw/
+*.nii
+*.nii.gz
+
+.venv/
+venv/
+env/
+
+__pychache__/
+*.py[cod]
+*$py.class
+
+.ipynb_checkpoints/
+
+# editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
