@@ -2,7 +2,7 @@
 
 A pure Python pipeline for modeling the human left ventricle (LV) as a smooth surface of revolution from cardiac MRI segmentations (ACDC dataset) and quantifying geometric remodeling in Dilated Cardiomyopathy (`DCM`) versus Normal (`NOR`) hearts using differential geometry.
 
-📄 **Full Technical Report (LaTeX / Overleaf):** [Read the full report on Overleaf](https://www.overleaf.com/read/YOUR_OVERLEAF_LINK_HERE)
+📄 **Full Technical Report (LaTeX / Overleaf):** [Read the full report on Overleaf](https://www.overleaf.com/project/6b2981f7ac346b543e7a354f/share#4032f79f00032489adc156d150192294934e6cb2cac427cb)
 
 ---
 
