@@ -5,6 +5,15 @@ A pure Python pipeline for modeling the human left ventricle (LV) as a smooth su
 📄 **Full Technical Report (LaTeX / Overleaf):** [Read the full report on Overleaf](https://www.overleaf.com/project/6b2981f7ac346b543e7a354f/share#4032f79f00032489adc156d150192294934e6cb2cac427cb)
 
 ---
+## Dataset & Licensing
+
+This project uses the **Automated Cardiac Diagnosis Challenge (ACDC)** dataset, obtained via Kaggle.
+
+> **Note:** Raw MRI segmentation files (`.nii` / `.nii.gz`) and patient metadata are **not included** in this repository due to dataset licensing restrictions and file size constraints.
+
+To reproduce the analysis locally:
+1. Download the ACDC dataset from [Kaggle](https://www.kaggle.com/datasets/mohamedhedidjemaa/dataset-from-the-miccai-challenge-2017) (or the official ACDC challenge portal) in accordance with its license terms.
+2. Place the patient folders (`patient001`–`patient020` for `DCM` and `patient061`–`patient080` for `NOR`) inside the `data/raw/` directory before running the pipeline scripts.
 
 ## Mathematical Overview
 
