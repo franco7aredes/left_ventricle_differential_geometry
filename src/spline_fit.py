@@ -10,12 +10,12 @@ def fit_radial_spline(
     ) -> dict:
     """
     Adjusts a cubic soft spline to the radial profile r(z) and evaluates
-    r(z), r'(z) and r''(z) in a fine grill
-    z: long coordinates in mm (strictly crec)
+    r(z), r'(z) and r''(z) in a fine grid
+    z: longitudinal coordinates in mm (strictly crec)
     r: equivalent radium in mm
     smoothing: parameter 's' of UnivariateSpline.
      If None, uses a moderate soft proportionate to the number of cuts
-     n_eval: # of poits to evaluate the soft curve
+     n_eval: # of points to evaluate the soft curve
     """
 
     if len(z) < 4:
@@ -33,7 +33,7 @@ def fit_radial_spline(
     dr_eval = d1(z_eval)
     d2r_eval = d2(z_eval)
 
-    # avoid Radium <= 0 in extremes for overoscilation of spline
+    # avoid Radii <= 0 in extremes for overoscilation of spline
     r_eval = np.clip(r_eval, 1e-3, None)
 
     return {

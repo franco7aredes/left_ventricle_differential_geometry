@@ -44,7 +44,7 @@ def run_cohort() -> pd.DataFrame:
                "ES_umbilicity": g_es["umbilicity_index"],
             })
         except Exception as e:
-            print(f"[AVISO] Se omitió {p_dir.name}: {e}")
+            print(f"[Warning] It has been omitted {p_dir.name}: {e}")
 
     df = pd.DataFrame(rows)
     out_csv = ROOT / "data" / "processed" / "cohort_metrics.csv"

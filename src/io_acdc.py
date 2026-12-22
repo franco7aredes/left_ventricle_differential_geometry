@@ -39,8 +39,8 @@ def extract_lv_profile(mask_path: Path, lv_label: int = 3) -> tuple[np.ndarray, 
     """
     extracts the radial profile equivalent r(z) of lv from an NIfTI mask (.nii.gz)
     returns:
-    z_mm: coordinates in mm (starting from 0)
-    r_mm: equivalent raaio in mm in each axial cut
+    z_mm: longitudinal coordinates in mm (starting from 0)
+    r_mm: equivalent radio in mm in each axial cut
     """
 
     img = nib.load(str(mask_path))
