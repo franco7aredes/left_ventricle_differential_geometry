@@ -17,7 +17,7 @@ def plot_patient_profiles(
     visualizes r(z), K(z), H(z) comparing ED vs ES for one patient
     """
     fig, axes = plt.subplots(1, 3, figsize=(15, 4.5))
-    fig.suptitle(f"Perfiles geométricos — {patient_id} ({group})", fontsize=13, fontweight="bold")
+    fig.suptitle(f"geometric profiles — {patient_id} ({group})", fontsize=13, fontweight="bold")
 
     # 1. radial profile r(z)
     ax = axes[0]
